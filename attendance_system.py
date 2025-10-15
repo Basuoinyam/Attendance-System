@@ -5,8 +5,8 @@ from datetime import datetime
 def get_connection():
     return psycopg2.connect(
         dbname="attendance_db",
-        user="postgres",          # ← عدل لليوزر بتاعك
-        password="basuoiny 0122",  # ← عدل للباسورد بتاعك
+        user="###########",          # ← عدل لليوزر بتاعك
+        password="#########",  # ← عدل للباسورد بتاعك
         host="localhost",
         port="5432"
     )
